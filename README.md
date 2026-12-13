@@ -96,6 +96,7 @@
          <li><a href="https://www.deviceinfo.me/">Device Info</a></li>
          <li><a href="https://infosniper.net/">InfoSniper</a></li>
          <li><a href="https://www.myip.com/">MyIP</a></li>
+         <li><a href="https://bestiphider.com/what-is-my-ip-address/">What Is My IP Address (BestIPHider)</a></li>
          <li><a href="https://www.whatismybrowser.com/">What Is My Browser</a></li>
          <li><a href="https://demo.shieldlabs.ai/anonymity-checker">ShieldLabs Anonymity Checker</a></li>
        </ul>
