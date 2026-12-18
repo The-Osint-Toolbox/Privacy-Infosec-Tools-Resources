@@ -21,6 +21,8 @@
      <p>Fun website that demomstrates what information is captured when you visit a website.</p>
     <li><a href="https://www.cloudflare.com/ssl/encrypted-sni/">Cloudflare</a></li> 
      <p>Tests whether your DNS queries and answers are encrypted.</p>
+    <li><a href="https://cookierocks.com/scan/">Cookie Rocks Scan</a></li>
+     <p>Free online scan: a real browser opens a site, clicks Accept, then Refuse in the cookie banner, and lists the cookies, storage and outside calls that keep running after the refusal.</p>
     <li><a href="https://github.com/tycrek/degoogle">DeGoogle</a></li> 
      <p>A list of alternatives to Google products. Privacy tips, tricks, and links.</p>  
     <li><a href="https://digital-defense.io/">Digital Defense</a></li>
