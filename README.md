@@ -196,6 +196,10 @@
       <ul>
        <li><a href="https://pop.system76.com/">PopOS</a></li>
         <p>Pop!_OS is a free and open-source Linux distribution, based upon Ubuntu.</p>
+       <li><a href="https://www.qubes-os.org/">Qubes OS</a></li>
+        <p>Qubes OS is a security-focused desktop operating system that isolates apps and tasks in separate Xen virtual machines (compartmentalization).</p>
+       <li><a href="https://secure-os.org/which-secure-os-quiz/">Secure OS Quiz</a></li>
+        <p>Free four-question quiz that matches your threat model, skill level and hardware to Tails, Qubes OS, Whonix or a hardened everyday distro, with the reasoning shown.</p>
        <li><a href="https://tails.boum.org/">Tails OS</a></li> 
         <p>Tails is a security-focused Debian-based Linux distribution aimed at preserving privacy and anonymity.</p>
        <li><a href="https://ubuntu.com/">Ubuntu OS</a></li> 
