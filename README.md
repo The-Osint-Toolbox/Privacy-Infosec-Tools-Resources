@@ -98,6 +98,7 @@
          <li><a href="https://browserleaks.com/">BrowserLeaks</a></li>
          <li><a href="https://coveryourtracks.eff.org/">Cover Your Tracks</a></li>
          <li><a href="https://www.deviceinfo.me/">Device Info</a></li>
+         <li><a href="https://wethepurple.org/browser-privacy-check">WeThePurple Browser Privacy Check</a></li>
          <li><a href="https://infosniper.net/">InfoSniper</a></li>
          <li><a href="https://www.myip.com/">MyIP</a></li>
          <li><a href="https://bestiphider.com/what-is-my-ip-address/">What Is My IP Address (BestIPHider)</a></li>
