@@ -13,6 +13,8 @@
      <p>Search the directory to see which website use 2FA.</p>
     <li><a href="https://adstransparency.google.com/?region=NO">Ad Transparency Centre</a></li> 
      <p>Insight into ads contributes to online security and transparency.</p>  
+    <li><a href="https://github.com/nedwalsch/alpr-log-cleaner">ALPR Log Cleaner</a></li>
+     <p>Free, offline Python tool that takes personal details out of police license plate reader search logs before they are shared.</p>
     <li><a href="https://bannerproof.app/">Bannerproof</a></li>
      <p>Free scan that shows which trackers a website loads before you consent, and whether they keep sending data after you click "Reject all".</p>
     <li><a href="https://themarkup.org/blacklight">Blacklight</a></li>
