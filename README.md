@@ -103,6 +103,7 @@
          <li><a href="https://bestiphider.com/what-is-my-ip-address/">What Is My IP Address (BestIPHider)</a></li>
          <li><a href="https://www.whatismybrowser.com/">What Is My Browser</a></li>
          <li><a href="https://demo.shieldlabs.ai/anonymity-checker">ShieldLabs Anonymity Checker</a></li>
+         <li><a href="https://vibe-checker.appwrite.network/">VibeShield Security Headers &amp; JS Secret Scanner</a></li>
        </ul>
 </table>
 <table>
